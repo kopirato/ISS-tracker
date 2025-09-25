@@ -1,6 +1,6 @@
 // iss-tracker.js
 const API = 'https://api.wheretheiss.at/v1/satellites/25544';
-const UPDATE_MS = 3000;
+const UPDATE_MS = 1000;
 
 const latEl = document.getElementById('lat');
 const lonEl = document.getElementById('lon');
