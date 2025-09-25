@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ISS Live Tracker</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-sA+e6g1wqgQv3uX8o4sXYeGJk8m6Kp1tI2g9e+4p9hM=" crossorigin=""/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>ISS — Live Location</h1>
+    <p id="info">Loading current position…</p>
+    <button id="shareBtn">🔗 Share</button>
+  </header>
+
+  <main>
+    <div id="map"></div>
+    <section id="details">
+      <div><strong>Latitude</strong>: <span id="lat">—</span></div>
+      <div><strong>Longitude</strong>: <span id="lon">—</span></div>
+      <div><strong>Altitude</strong>: <span id="alt">—</span> km</div>
+      <div><strong>Velocity</strong>: <span id="vel">—</span> km/h</div>
+      <div><strong>Updated</strong>: <span id="time">—</span></div>
+      <div id="distanceBox" style="margin-top:10px;display:none;">
+        <strong>Distance since shared:</strong> <span id="distance">—</span> km
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Data from WhereTheISS.at API • Map tiles © OpenStreetMap contributors</small>
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-o5k6u1rKj0p/0b2r6QmCh4Gq0g6k5m9g3gDk8jv2R9o=" crossorigin=""></script>
+
+  <script src="iss-tracker.js"></script>
+</body>
+</html>
